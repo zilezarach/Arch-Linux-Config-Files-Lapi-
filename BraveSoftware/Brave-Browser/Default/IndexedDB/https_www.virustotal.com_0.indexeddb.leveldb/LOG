@@ -1,7 +1,0 @@
-2025/07/04-06:50:32.529 53c Reusing MANIFEST /home/zile/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.virustotal.com_0.indexeddb.leveldb/MANIFEST-000001
-2025/07/04-06:50:32.529 53c Recovering log #4
-2025/07/04-06:50:32.531 53c Reusing old log /home/zile/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.virustotal.com_0.indexeddb.leveldb/000004.log 
-2025/07/04-06:50:41.365 53d Level-0 table #8: started
-2025/07/04-06:50:41.371 53d Level-0 table #8: 11255 bytes OK
-2025/07/04-06:50:41.379 53d Delete type=0 #4
-2025/07/04-06:50:41.379 53b Manual compaction at level-0 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)
