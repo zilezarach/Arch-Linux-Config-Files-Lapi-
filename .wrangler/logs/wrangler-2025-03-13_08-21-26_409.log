@@ -1,0 +1,47 @@
+
+--- 2025-03-13T08:21:26.573Z debug
+🪵  Writing logs to "/home/zile/.config/.wrangler/logs/wrangler-2025-03-13_08-21-26_409.log"
+---
+
+--- 2025-03-13T08:21:26.573Z debug
+Metrics dispatcher: Posting data {"deviceId":"ae97a76a-05d6-45e8-87a2-0207b9dec700","event":"wrangler command started","timestamp":1741854086572,"properties":{"amplitude_session_id":1741854086569,"amplitude_event_id":0,"wranglerVersion":"3.114.1","osPlatform":"Linux","osVersion":"#1 SMP PREEMPT_DYNAMIC Tue, 22 Oct 2024 18:31:38 +0000","nodeVersion":20,"isFirstUsage":true,"configFileType":"none","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":true,"hasAssets":false,"argsUsed":[],"argsCombination":"","command":"wrangler login","args":{"xJsonConfig":true,"j":true,"browser":true}}}
+---
+
+--- 2025-03-13T08:21:45.271Z log
+
+ ⛅️ wrangler 3.114.1
+[38;2;255;136;0m--------------------[39m
+
+---
+
+--- 2025-03-13T08:21:45.295Z log
+Attempting to login via OAuth...
+---
+
+--- 2025-03-13T08:21:45.308Z log
+Opening a link in your default browser: https://dash.cloudflare.com/oauth2/auth?response_type=code&client_id=54d11594-84e4-41aa-b438-e81b8fa78ee7&redirect_uri=http%3A%2F%2Flocalhost%3A8976%2Foauth%2Fcallback&scope=account%3Aread%20user%3Aread%20workers%3Awrite%20workers_kv%3Awrite%20workers_routes%3Awrite%20workers_scripts%3Awrite%20workers_tail%3Aread%20d1%3Awrite%20pages%3Awrite%20zone%3Aread%20ssl_certs%3Awrite%20ai%3Awrite%20queues%3Awrite%20pipelines%3Awrite%20offline_access&state=D_h7TjU.LW4~ZHnKTr5f28xM~dHmotMh&code_challenge=Ei1UZmPRa6kBUmEwruhr9D8kcpAeU4BLP2LG7Y5WPyQ&code_challenge_method=S256
+---
+
+--- 2025-03-13T08:22:08.324Z debug
+Checking if domain has Access enabled: dash.cloudflare.com
+---
+
+--- 2025-03-13T08:22:08.324Z debug
+Access switch not cached for: dash.cloudflare.com
+---
+
+--- 2025-03-13T08:22:09.080Z debug
+Caching access switch for: dash.cloudflare.com
+---
+
+--- 2025-03-13T08:22:10.451Z log
+Successfully logged in.
+---
+
+--- 2025-03-13T08:22:10.456Z debug
+Metrics dispatcher: Posting data {"deviceId":"ae97a76a-05d6-45e8-87a2-0207b9dec700","event":"login user","timestamp":1741854130456,"properties":{"category":"Workers","wranglerVersion":"3.114.1","os":"linux:x64"}}
+---
+
+--- 2025-03-13T08:22:10.467Z debug
+Metrics dispatcher: Posting data {"deviceId":"ae97a76a-05d6-45e8-87a2-0207b9dec700","event":"wrangler command completed","timestamp":1741854130467,"properties":{"amplitude_session_id":1741854086569,"amplitude_event_id":1,"wranglerVersion":"3.114.1","osPlatform":"Linux","osVersion":"#1 SMP PREEMPT_DYNAMIC Tue, 22 Oct 2024 18:31:38 +0000","nodeVersion":20,"isFirstUsage":false,"configFileType":"none","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":true,"hasAssets":false,"argsUsed":[],"argsCombination":"","command":"wrangler login","args":{"xJsonConfig":true,"j":true,"browser":true},"durationMs":43919,"durationSeconds":43.919,"durationMinutes":0.7319833333333333}}
+---

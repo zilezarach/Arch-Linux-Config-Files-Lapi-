@@ -1,0 +1,23 @@
+{
+  "add books dialog dir": "/home/zile/Project/Books",
+  "add books dialog dir-last-used-filter-spec-all-files": false,
+  "database location dialog": "/home/zile/Project/Books/LIB",
+  "notified-version-updates": {
+    "__class__": "set",
+    "__value__": [
+      "8.13"
+    ]
+  },
+  "sort_history": [
+    [
+      "timestamp",
+      false
+    ],
+    [
+      "timestamp",
+      false
+    ]
+  ],
+  "welcome_wizard_device": "default",
+  "welcome_wizard_was_run": true
+}

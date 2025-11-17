@@ -1,0 +1,11 @@
+# GIMP gimp-text-tool options
+
+(foreground
+    (color "HSVA float" 16 "\0\0\0\0\0\0\0\0\0\0\0\0\0\0\200\77" 0))
+(palette "Color History")
+(font "Sans-serif")
+(font-size 11)
+(justify right)
+(show-on-canvas no)
+
+# end of gimp-text-tool options

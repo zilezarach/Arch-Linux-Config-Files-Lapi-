@@ -1,0 +1,85 @@
+08:27:05 [vokoscreenNG] Desktop session is a Wayland session
+08:27:05 [vokoscreenNG] Version: 4.2.0
+08:27:05 [vokoscreenNG] Locale: en_US
+08:27:05 [vokoscreenNG] Log from: 2024-11-14 08:27:05
+08:27:05 [vokoscreenNG] Country: United States
+08:27:05 [vokoscreenNG] Qt: 6.8.0
+08:27:05 [vokoscreenNG] GStreamer 1.24.8
+08:27:05 [vokoscreenNG] Operating system: Arch Linux
+08:27:05 [vokoscreenNG] CPU Architecture: x86_64
+08:27:05 [vokoscreenNG] Count CPU: 4
+08:27:05 [vokoscreenNG] vokoscreenNG running as: wayland client
+08:27:05 [vokoscreenNG] vokoscreenNG running on: wayland
+08:27:05 [vokoscreenNG] Desktop: Hyprland
+08:27:05 [vokoscreenNG] Icon-Theme: hicolor
+08:27:05 [vokoscreenNG] Styles: QList(qt5ct-style, qt6ct-style, Windows, Fusion)
+08:27:05 [vokoscreenNG] Qt-PluginsPath:      /usr/lib/qt6/plugins
+08:27:05 [vokoscreenNG] Qt-TranslationsPath: /usr/share/qt6/translations
+08:27:05 [vokoscreenNG] Qt-LibraryPath:      /usr/lib
+08:27:05 [vokoscreenNG] Log: /home/zile/.config/vokoscreenNG/log/2024-11-14_08-27-05.log
+08:27:05 [vokoscreenNG] Default Videopath: /home/zile/Videos
+
+08:27:05 [vokoscreenNG] --- GStreamer elements ---
+08:27:05 [vokoscreenNG] + pipewiresrc
+08:27:05 [vokoscreenNG] + pulsesrc
+08:27:05 [vokoscreenNG] + queue
+08:27:05 [vokoscreenNG] + capsfilter
+08:27:05 [vokoscreenNG] + videoconvert
+08:27:05 [vokoscreenNG] + videorate
+08:27:05 [vokoscreenNG] + audioconvert
+08:27:05 [vokoscreenNG] + audiorate
+08:27:05 [vokoscreenNG] + filesink
+08:27:05 [vokoscreenNG] + videoscale
+08:27:05 [vokoscreenNG] + h264parse
+08:27:05 [vokoscreenNG] + audiomixer
+08:27:05 [vokoscreenNG] + videocrop
+
+08:27:05 [vokoscreenNG] Formats, video- and audio codec are only for record, not for the player
+08:27:05 [vokoscreenNG] Video formats:
+08:27:05 [vokoscreenNG] + matroskamux (mkv)
+08:27:05 [vokoscreenNG] + webmmux (webm)
+08:27:05 [vokoscreenNG] + avimux (avi)
+08:27:05 [vokoscreenNG] + mp4mux (mp4)
+08:27:05 [vokoscreenNG] + qtmux (mov)
+
+08:27:05 [vokoscreenNG] Format was changed, codecs are inserted:
+08:27:05 [vokoscreenNG] + vp8enc
+08:27:05 [vokoscreenNG] + x264enc
+
+08:27:05 [vokoscreenNG] Video encoder:
+08:27:05 [vokoscreenNG] - openh264enc
+08:27:05 [vokoscreenNG] + vp8enc
+08:27:05 [vokoscreenNG] + x264enc
+
+08:27:05 [vokoscreenNG] Audio encoder:
+08:27:05 [vokoscreenNG] + vorbisenc
+08:27:05 [vokoscreenNG] + flacenc
+08:27:05 [vokoscreenNG] + opusenc
+08:27:05 [vokoscreenNG] + lamemp3enc
+
+08:27:06 [vokoscreenNG] This screen is the primary screen:  eDP-1
+08:27:06 [vokoscreenNG] DevicePixelRatio: 2  (Normal displays is 1, Retina display is 2)
+08:27:06 [vokoscreenNG] myDevicePixelRatio: 2
+08:27:06 [vokoscreenNG] Screen Resolution width : 1280
+08:27:06 [vokoscreenNG] Screen Resolution height : 720
+08:27:06 [vokoscreenNG] Vertical refresh rate of the screen in Hz: 60.02
+08:27:06 [vokoscreenNG] Screen orientation Qt::LandscapeOrientation
+08:27:06 [vokoscreenNG] Color depth of the screen:  32
+08:27:06 [vokoscreenNG] Model from screen:  0x04A1
+08:27:06 [vokoscreenNG] Manufactur from screen:  LG Display
+08:27:06 [vokoscreenNG] SerialNumber from screen:  
+
+08:27:06 [vokoscreenNG] Format was changed, codecs are inserted:
+08:27:06 [vokoscreenNG] + x264enc
+08:27:06 [vokoscreenNG] [Camera added:] 64 Integrated_Webcam_HD: Integrate
+08:27:06 The cached device pixel ratio value was stale on window update.  Please file a QTBUG which explains how to reproduce.
+
+08:27:13 [vokoscreenNG] Start portal fullscreen
+08:27:13 [vokoscreenNG] Mouse cursor is recording
+08:27:13 [vokoscreenNG] 1111111111 Begin create portal session
+08:27:13 [vokoscreenNG] 2222222222 QDBusConnection::sessionBus().connect:  true
+08:27:13 [vokoscreenNG] 3333333333 slot_gotCreateSessionResponse --Begin--
+08:27:13 [vokoscreenNG] 4444444444 slot_gotCreateSessionResponse(): QDBusMessage(type=MethodCall, service=org.freedesktop.portal.Desktop, path=/org/freedesktop/portal/desktop, interface=org.freedesktop.portal.ScreenCast, member=SelectSources, signature=, contents=([ObjectPath: /org/freedesktop/portal/desktop/session/1_85/u1], [QVariantMap]) )
+08:27:13 [vokoscreenNG] 5555555555 slot_gotCreateSessionResponse() into else reply.value().path() : /org/freedesktop/portal/desktop/request/1_85/u2
+08:27:13 8888888888 test test true
+08:27:16 [vokoscreenNG] 9999999999 Got response from portal SelectSources

@@ -1,0 +1,6 @@
+{
+  "credentials_location": "/home/zile/.config/zotify/credentials.json",
+  "download_format": "mp3",
+  "download_lyrics": true,
+  "download_quality": "auto"
+}

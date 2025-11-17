@@ -1,0 +1,298 @@
+
+--- 2025-03-13T08:32:03.046Z debug
+🪵  Writing logs to "/home/zile/.config/.wrangler/logs/wrangler-2025-03-13_08-32-02_871.log"
+---
+
+--- 2025-03-13T08:32:03.046Z debug
+Metrics dispatcher: Posting data {"deviceId":"ae97a76a-05d6-45e8-87a2-0207b9dec700","event":"wrangler command started","timestamp":1741854723046,"properties":{"amplitude_session_id":1741854723043,"amplitude_event_id":0,"wranglerVersion":"3.114.1","osPlatform":"Linux","osVersion":"#1 SMP PREEMPT_DYNAMIC Tue, 22 Oct 2024 18:31:38 +0000","nodeVersion":20,"isFirstUsage":false,"configFileType":"jsonc","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":true,"hasAssets":false,"argsUsed":[],"argsCombination":"","command":"wrangler publish","args":{"xJsonConfig":true,"j":true,"noBundle":false,"latest":false,"keepVars":false,"xAutoCreate":true}}}
+---
+
+--- 2025-03-13T08:32:03.062Z debug
+.env file not found at ".env". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-03-13T08:32:03.142Z log
+
+ ⛅️ wrangler 3.114.1
+[38;2;255;136;0m--------------------[39m
+
+---
+
+--- 2025-03-13T08:32:03.212Z warn
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1m`wrangler publish` is deprecated and will be removed in the next major version.[0m
+
+  Please use `wrangler deploy` instead, which accepts
+  exactly the same arguments.
+
+
+---
+
+--- 2025-03-13T08:32:03.248Z debug
+-- START CF API REQUEST: GET https://api.cloudflare.com/client/v4/memberships?page=1
+---
+
+--- 2025-03-13T08:32:03.248Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:03.248Z debug
+INIT: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:03.248Z debug
+-- END CF API REQUEST
+---
+
+--- 2025-03-13T08:32:05.562Z debug
+-- START CF API RESPONSE: OK 200
+---
+
+--- 2025-03-13T08:32:05.563Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:05.563Z debug
+RESPONSE: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:05.563Z debug
+-- END CF API RESPONSE
+---
+
+--- 2025-03-13T08:32:05.565Z debug
+Saving to cache: {"account":{"id":"16f9c86dfb9895c5609686d6c7b9e1c0","name":"Zarachiistephen@gmail.com's Account"}}
+---
+
+--- 2025-03-13T08:32:05.566Z debug
+Starting verifyWorkerMatchesCITag() with tag: undefined, name: proxy-worker
+---
+
+--- 2025-03-13T08:32:05.566Z debug
+No WRANGLER_CI_MATCH_TAG variable provided, aborting verifyWorkerMatchesCITag()
+---
+
+--- 2025-03-13T08:32:05.568Z debug
+-- START CF API REQUEST: GET https://api.cloudflare.com/client/v4/accounts/16f9c86dfb9895c5609686d6c7b9e1c0/workers/services/proxy-worker
+---
+
+--- 2025-03-13T08:32:05.568Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:05.568Z debug
+INIT: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:05.568Z debug
+-- END CF API REQUEST
+---
+
+--- 2025-03-13T08:32:07.297Z debug
+-- START CF API RESPONSE: Not Found 404
+---
+
+--- 2025-03-13T08:32:07.298Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:07.298Z debug
+RESPONSE: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:07.298Z debug
+-- END CF API RESPONSE
+---
+
+--- 2025-03-13T08:32:07.303Z debug
+-- START CF API REQUEST: GET https://api.cloudflare.com/client/v4/accounts/16f9c86dfb9895c5609686d6c7b9e1c0/workers/scripts/proxy-worker/deployments
+---
+
+--- 2025-03-13T08:32:07.304Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:07.304Z debug
+INIT: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:07.304Z debug
+-- END CF API REQUEST
+---
+
+--- 2025-03-13T08:32:08.688Z debug
+-- START CF API RESPONSE: Not Found 404
+---
+
+--- 2025-03-13T08:32:08.689Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:08.689Z debug
+RESPONSE: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:08.689Z debug
+-- END CF API RESPONSE
+---
+
+--- 2025-03-13T08:32:08.726Z log
+Total Upload: [32m0.19 KiB / gzip: 0.16 KiB[39m
+---
+
+--- 2025-03-13T08:32:08.736Z debug
+-- START CF API REQUEST: PUT https://api.cloudflare.com/client/v4/accounts/16f9c86dfb9895c5609686d6c7b9e1c0/workers/scripts/proxy-worker?excludeScript=true
+---
+
+--- 2025-03-13T08:32:08.736Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:08.736Z debug
+INIT: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:08.746Z debug
+BODY: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:08.746Z debug
+-- END CF API REQUEST
+---
+
+--- 2025-03-13T08:32:11.488Z debug
+-- START CF API RESPONSE: OK 200
+---
+
+--- 2025-03-13T08:32:11.488Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:11.488Z debug
+RESPONSE: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:11.488Z debug
+-- END CF API RESPONSE
+---
+
+--- 2025-03-13T08:32:11.490Z log
+No bindings found.
+---
+
+--- 2025-03-13T08:32:11.492Z log
+Uploaded proxy-worker (4.19 sec)
+---
+
+--- 2025-03-13T08:32:11.493Z debug
+-- START CF API REQUEST: GET https://api.cloudflare.com/client/v4/accounts/16f9c86dfb9895c5609686d6c7b9e1c0/workers/scripts/proxy-worker/subdomain
+---
+
+--- 2025-03-13T08:32:11.493Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:11.493Z debug
+INIT: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:11.493Z debug
+-- END CF API REQUEST
+---
+
+--- 2025-03-13T08:32:13.336Z debug
+-- START CF API RESPONSE: OK 200
+---
+
+--- 2025-03-13T08:32:13.337Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:13.337Z debug
+RESPONSE: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:13.337Z debug
+-- END CF API RESPONSE
+---
+
+--- 2025-03-13T08:32:13.338Z debug
+-- START CF API REQUEST: GET https://api.cloudflare.com/client/v4/accounts/16f9c86dfb9895c5609686d6c7b9e1c0/workers/subdomain
+---
+
+--- 2025-03-13T08:32:13.338Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:13.338Z debug
+INIT: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:13.338Z debug
+-- END CF API REQUEST
+---
+
+--- 2025-03-13T08:32:14.888Z debug
+-- START CF API RESPONSE: Not Found 404
+---
+
+--- 2025-03-13T08:32:14.888Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:14.888Z debug
+RESPONSE: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:14.888Z debug
+-- END CF API RESPONSE
+---
+
+--- 2025-03-13T08:32:14.892Z warn
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mYou need to register a workers.dev subdomain before publishing to workers.dev[0m
+
+
+---
+
+--- 2025-03-13T08:32:22.664Z warn
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1m is invalid, please choose another subdomain.[0m
+
+
+---
+
+--- 2025-03-13T08:32:25.577Z debug
+-- START CF API REQUEST: GET https://api.cloudflare.com/client/v4/accounts/16f9c86dfb9895c5609686d6c7b9e1c0/workers/subdomains/y
+---
+
+--- 2025-03-13T08:32:25.578Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:25.578Z debug
+INIT: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:25.578Z debug
+-- END CF API REQUEST
+---
+
+--- 2025-03-13T08:32:28.292Z debug
+-- START CF API RESPONSE: Forbidden 403
+---
+
+--- 2025-03-13T08:32:28.292Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:28.292Z debug
+RESPONSE: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2025-03-13T08:32:28.292Z debug
+-- END CF API RESPONSE
+---
+
+--- 2025-03-13T08:32:28.294Z error
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mSubdomain is unavailable, please try a different subdomain[0m
+
+
+---

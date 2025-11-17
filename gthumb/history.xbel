@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///home/zile/Project/My-Portfolio/src/app" added="2025-06-14T15:17:17.870120Z" modified="2025-06-14T15:17:17.870126Z" visited="2025-06-14T15:17:17.870121Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2025-06-14T15:17:17.870122Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/zile/Downloads" added="2025-06-14T15:17:17.870127Z" modified="2025-06-14T15:17:17.870132Z" visited="2025-06-14T15:17:17.870127Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2025-06-14T15:17:17.870129Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///mnt/temp/DCIM/100EOS_R" added="2025-06-14T15:17:17.870133Z" modified="2025-06-14T15:17:17.870136Z" visited="2025-06-14T15:17:17.870133Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2025-06-14T15:17:17.870136Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///mnt/temp/DCIM" added="2025-06-14T15:17:17.870137Z" modified="2025-06-14T15:17:17.870141Z" visited="2025-06-14T15:17:17.870137Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2025-06-14T15:17:17.870139Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>

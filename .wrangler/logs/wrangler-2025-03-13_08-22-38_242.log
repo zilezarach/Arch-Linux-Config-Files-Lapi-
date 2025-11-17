@@ -1,0 +1,32 @@
+
+--- 2025-03-13T08:22:38.410Z debug
+🪵  Writing logs to "/home/zile/.config/.wrangler/logs/wrangler-2025-03-13_08-22-38_242.log"
+---
+
+--- 2025-03-13T08:22:38.410Z debug
+Metrics dispatcher: Posting data {"deviceId":"ae97a76a-05d6-45e8-87a2-0207b9dec700","event":"wrangler command started","timestamp":1741854158410,"properties":{"amplitude_session_id":1741854158407,"amplitude_event_id":0,"wranglerVersion":"3.114.1","osPlatform":"Linux","osVersion":"#1 SMP PREEMPT_DYNAMIC Tue, 22 Oct 2024 18:31:38 +0000","nodeVersion":20,"isFirstUsage":false,"configFileType":"none","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":true,"hasAssets":false,"argsUsed":[],"argsCombination":"","command":"wrangler init","args":{"xJsonConfig":true,"j":true,"delegateC3":true,"c3":true,"name":"<REDACTED>"}}}
+---
+
+--- 2025-03-13T08:22:59.851Z log
+
+ ⛅️ wrangler 3.114.1
+[38;2;255;136;0m--------------------[39m
+
+---
+
+--- 2025-03-13T08:23:00.036Z log
+Using npm as package manager.
+---
+
+--- 2025-03-13T08:23:00.038Z log
+The `init` command now delegates to `create-cloudflare` instead. You can use the `--no-c3` flag to access the old implementation.
+
+---
+
+--- 2025-03-13T08:23:00.038Z log
+🌀 Running `npm create cloudflare\@\^2.5.0 -- proxy-worker`...
+---
+
+--- 2025-03-13T08:30:22.336Z debug
+Metrics dispatcher: Posting data {"deviceId":"ae97a76a-05d6-45e8-87a2-0207b9dec700","event":"wrangler command completed","timestamp":1741854622336,"properties":{"amplitude_session_id":1741854158407,"amplitude_event_id":1,"wranglerVersion":"3.114.1","osPlatform":"Linux","osVersion":"#1 SMP PREEMPT_DYNAMIC Tue, 22 Oct 2024 18:31:38 +0000","nodeVersion":20,"isFirstUsage":false,"configFileType":"none","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":true,"hasAssets":false,"argsUsed":[],"argsCombination":"","command":"wrangler init","args":{"xJsonConfig":true,"j":true,"delegateC3":true,"c3":true,"name":"<REDACTED>"},"durationMs":463953,"durationSeconds":463.953,"durationMinutes":7.73255}}
+---

@@ -1,0 +1,158 @@
+{
+   "checksum": "36a9a7b3c5e38d8c3d0e2e68a4b501d2",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13374852516000000",
+            "date_last_used": "0",
+            "guid": "fdb5ca52-699e-4abb-9dfc-abe0808f6a70",
+            "id": "5",
+            "name": "Pirated Games Mega Thread",
+            "type": "url",
+            "url": "https://rentry.org/pgames"
+         }, {
+            "date_added": "13375272028000000",
+            "date_last_used": "13394638150133793",
+            "guid": "6b999c99-280f-49ac-8c15-ae97e481a00b",
+            "id": "6",
+            "name": "Lite-GPT - Free ChatGPT Mirror Site",
+            "type": "url",
+            "url": "https://link.fuckicoding.com/#/"
+         }, {
+            "date_added": "13386069619000000",
+            "date_last_used": "13396804747519529",
+            "guid": "23d92eba-2ea3-4aea-8118-1f0700d87815",
+            "id": "8",
+            "name": "Inbox (1,654) - zarachiistephen@gmail.com - Gmail",
+            "type": "url",
+            "url": "https://mail.google.com/mail/u/1/#inbox"
+         }, {
+            "date_added": "13386674217000000",
+            "date_last_used": "0",
+            "guid": "af68dbf5-2ca5-4a0b-aa2f-30b7f138b2d3",
+            "id": "9",
+            "name": "7:46 Now playing",
+            "type": "url",
+            "url": "https://www.youtube.com/watch?v=_uZFWHbD-_M&t=254s"
+         }, {
+            "date_added": "13385943852000000",
+            "date_last_used": "0",
+            "guid": "85c3536a-2eda-45a1-9514-0791fb820e5d",
+            "id": "10",
+            "name": "React Native Download Fixes",
+            "type": "url",
+            "url": "https://chatgpt.com/c/67a44bca-e658-8009-90e3-d5bc0dcee2d1"
+         }, {
+            "date_added": "13388051003000000",
+            "date_last_used": "0",
+            "guid": "1d36724c-4180-4fa5-8309-e53e8533a632",
+            "id": "7",
+            "name": "localhost:4030/home",
+            "type": "url",
+            "url": "http://localhost:4030/home"
+         }, {
+            "date_added": "13386775152000000",
+            "date_last_used": "13396825988546094",
+            "guid": "4b9b8c0d-7f2d-4c87-b830-5af11b2bdc3d",
+            "id": "11",
+            "name": "Security | Analytics | buffalofamily.club | Zarachiistephen@gmail.com's Account | Cloudflare",
+            "type": "url",
+            "url": "https://dash.cloudflare.com/16f9c86dfb9895c5609686d6c7b9e1c0/buffalofamily.club/security/analytics"
+         }, {
+            "date_added": "13394020457000000",
+            "date_last_used": "13396695245575801",
+            "guid": "be31fd0c-003a-4a4b-84da-fdb47aeaf4e6",
+            "id": "12",
+            "name": "Replacement Keyboard for Dell Inspiron 13 7000 7347 ...",
+            "type": "url",
+            "url": "https://laptopclinic.co.ke/products/replacement-keyboard-for-dell-inspiron-13-7000-7347-7348-7347-7352-7353-7359"
+         }, {
+            "date_added": "13394020462000000",
+            "date_last_used": "13396695485045521",
+            "guid": "f4c91ed7-621f-4f9e-9816-90994ba52b0a",
+            "id": "13",
+            "name": "Laptop CPU Fan for Dell Inspiron 13 7359 » Lapsol Technologies",
+            "type": "url",
+            "url": "https://lapsol.ke/product/laptop-cpu-fan-for-dell-inspiron-13-7359/"
+         }, {
+            "children": [ {
+               "children": [ {
+                  "date_added": "13374181279000000",
+                  "date_last_used": "0",
+                  "guid": "62df48df-91d8-45a6-af4e-fb5482711620",
+                  "id": "16",
+                  "name": "Get Help",
+                  "type": "url",
+                  "url": "https://support.mozilla.org/products/firefox"
+               }, {
+                  "date_added": "13374181279000000",
+                  "date_last_used": "0",
+                  "guid": "783f6f82-0e81-4847-9535-79b40a6ec394",
+                  "id": "17",
+                  "name": "Customize Firefox",
+                  "type": "url",
+                  "url": "https://support.mozilla.org/kb/customize-firefox-controls-buttons-and-toolbars?utm_source=firefox-browser&utm_medium=default-bookmarks&utm_campaign=customize"
+               }, {
+                  "date_added": "13374181279000000",
+                  "date_last_used": "0",
+                  "guid": "7842ed2d-4a88-453a-84af-12b113eba790",
+                  "id": "18",
+                  "name": "Get Involved",
+                  "type": "url",
+                  "url": "https://www.mozilla.org/contribute/"
+               }, {
+                  "date_added": "13374181279000000",
+                  "date_last_used": "0",
+                  "guid": "588e2317-53a1-4f92-b695-ff8e966fbfa5",
+                  "id": "19",
+                  "name": "About Us",
+                  "type": "url",
+                  "url": "https://www.mozilla.org/about/"
+               } ],
+               "date_added": "13394030970708704",
+               "date_last_used": "0",
+               "date_modified": "0",
+               "guid": "325bd2d5-e0ad-4713-82c1-7507b14fca78",
+               "id": "15",
+               "name": "Mozilla Firefox",
+               "type": "folder"
+            } ],
+            "date_added": "13394030970708588",
+            "date_last_used": "0",
+            "date_modified": "13394030970708588",
+            "guid": "fd51b1e9-82b2-4b7f-ad46-815c33f8c399",
+            "id": "14",
+            "name": "Imported From Firefox",
+            "type": "folder"
+         } ],
+         "date_added": "13394030946934265",
+         "date_last_used": "0",
+         "date_modified": "13396810937130897",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Bookmarks",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13394030946934272",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other bookmarks",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13394030946934279",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile bookmarks",
+         "type": "folder"
+      }
+   },
+   "version": 1
+}

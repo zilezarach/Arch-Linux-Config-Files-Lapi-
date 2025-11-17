@@ -1,0 +1,15 @@
+2025/11/03-07:06:36.316 4 Reusing MANIFEST /home/zile/.config/BraveSoftware/Brave-Browser/Default/Session Storage/MANIFEST-000001
+2025/11/03-07:06:36.326 4 Recovering log #248
+2025/11/03-07:06:36.345 4 Reusing old log /home/zile/.config/BraveSoftware/Brave-Browser/Default/Session Storage/000248.log 
+2025/11/03-07:07:55.180 5 Level-0 table #252: started
+2025/11/03-07:07:55.228 5 Level-0 table #252: 751107 bytes OK
+2025/11/03-07:07:55.238 5 Delete type=0 #248
+2025/11/03-07:07:55.241 5 Compacting 4@0 + 1@1 files
+2025/11/03-07:07:55.354 5 Generated table #253@0: 3822 keys, 833990 bytes
+2025/11/03-07:07:55.354 5 Compacted 4@0 + 1@1 files => 833990 bytes
+2025/11/03-07:07:55.362 5 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/11/03-07:07:55.364 5 Delete type=2 #247
+2025/11/03-07:07:55.364 5 Delete type=2 #244
+2025/11/03-07:07:55.365 5 Delete type=2 #252
+2025/11/03-07:07:55.365 5 Delete type=2 #241
+2025/11/03-07:07:55.365 5 Delete type=2 #249

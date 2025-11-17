@@ -1,0 +1,10 @@
+2025/06/26-06:13:13.285 677 Reusing MANIFEST /home/zile/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_open.spotify.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/06/26-06:13:13.286 677 Recovering log #7
+2025/06/26-06:13:13.297 677 Reusing old log /home/zile/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_open.spotify.com_0.indexeddb.leveldb/000007.log 
+2025/06/26-06:13:16.046 677 Level-0 table #13: started
+2025/06/26-06:13:16.077 677 Level-0 table #13: 1114836 bytes OK
+2025/06/26-06:13:16.085 677 Delete type=0 #7
+2025/06/26-06:13:16.285 678 Compacting 1@1 + 1@2 files
+2025/06/26-06:13:16.304 678 Generated table #14@1: 311 keys, 43989 bytes
+2025/06/26-06:13:16.304 678 Compacted 1@1 + 1@2 files => 43989 bytes
+2025/06/26-06:13:16.307 678 compacted to: files[ 0 0 1 0 0 0 0 ]

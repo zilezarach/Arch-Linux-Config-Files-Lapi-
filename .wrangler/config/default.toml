@@ -1,0 +1,20 @@
+oauth_token = "Rii8BXeoMRWSlhmG2vtuLf1pNse0YuRCT3YBbjsYOic.-6iGDcyWZ5DeT0vGHrAhp9yBEtzPSf134Ezy7uxIOyY"
+expiration_time = "2025-03-13T09:22:09.425Z"
+refresh_token = "8lPOW-xa5mRXtu9F32ZS4ejfrcZA7p4HA3cMvLsiRD4.ZZl0ylrX0KP_NWlFOO0JvAH_n2p9ITMjDr_xHard8qU"
+scopes = [
+  "account:read",
+  "user:read",
+  "workers:write",
+  "workers_kv:write",
+  "workers_routes:write",
+  "workers_scripts:write",
+  "workers_tail:read",
+  "d1:write",
+  "pages:write",
+  "zone:read",
+  "ssl_certs:write",
+  "ai:write",
+  "queues:write",
+  "pipelines:write",
+  "offline_access"
+]

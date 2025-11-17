@@ -1,0 +1,103 @@
+{
+  "geometry-of-main_window_geometry": {
+    "frame_geometry": {
+      "height": 630,
+      "width": 1236,
+      "x": 0,
+      "y": 0
+    },
+    "full_screened": false,
+    "geometry": {
+      "height": 630,
+      "width": 1236,
+      "x": 0,
+      "y": 0
+    },
+    "maximized": true,
+    "normal_geometry": {
+      "height": 630,
+      "width": 611,
+      "x": 0,
+      "y": 0
+    },
+    "qt": {
+      "__class__": "bytearray",
+      "__value__": "AdnQywADAAAAAAAAAAAAAAAABNMAAAJ1AAAAAAAAAAAAAAJiAAACdQAAAAACAAAABQAAAAAAAAAAAAAABNMAAAJ1"
+    },
+    "screen": {
+      "depth": 32,
+      "device_pixel_ratio": 2.0,
+      "geometry_in_logical_pixels": {
+        "height": 720,
+        "width": 1280,
+        "x": 0,
+        "y": 0
+      },
+      "index_in_screens_list": 0,
+      "manufacturer": "LG Display",
+      "model": "0x04A1",
+      "name": "eDP-1",
+      "serial": "",
+      "size_in_logical_pixels": {
+        "height": 720,
+        "width": 1280
+      },
+      "virtual_geometry": {
+        "height": 720,
+        "width": 1280,
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "main_window_state": {
+    "__class__": "bytearray",
+    "__value__": "AAAA/wAAAAH9AAAAAgAAAAAAAAAAAAAAAPwCAAAAAvsAAAAQAHQAbwBjAC0AZABvAGMAawAAAAAA/////wAAAIwA////+wAAABYAcwBlAGEAcgBjAGgALQBkAG8AYwBrAAAAAAD/////AAAAnQD///8AAAABAAAAAAAAAAD8AgAAAAT7AAAAFgBsAG8AbwBrAHUAcAAtAGQAbwBjAGsAAAAAAP////8AAACHAP////sAAAAcAGIAbwBvAGsAbQBhAHIAawBzAC0AZABvAGMAawAAAAAA/////wAAAPgA////+wAAABwAaQBuAHMAcABlAGMAdABvAHIALQBkAG8AYwBrAAAAAAD/////AAAAFQD////7AAAAHgBoAGkAZwBoAGwAaQBnAGgAdABzAC0AZABvAGMAawAAAAAA/////wAAANsA////AAAE1AAAAnYAAAAEAAAABAAAAAgAAAAI/AAAAAEAAAAAAAAAAQAAAB4AYQBjAHQAaQBvAG4AcwBfAHQAbwBvAGwAYgBhAHICAAAAAP////8AAAAAAAAAAA=="
+  },
+  "old_prefs_migrated": true,
+  "session_data": {
+    "controls_help_shown_count": 2,
+    "standalone_font_settings": {},
+    "standalone_misc_settings": {
+      "remember_last_read": true,
+      "remember_window_geometry": false,
+      "save_annotations_in_ebook": true,
+      "singleinstance": false
+    },
+    "standalone_recently_opened": [
+      {
+        "authors": [
+          "Thukaram, Mahadev;T, Dharmendra;",
+          "Dharmendra T"
+        ],
+        "key": "/home/zile/Project/Books/LIB/Thukaram, Mahadev;T, Dharmendra;/Advanced Malware Analysis and Intelligence_ Investigating malicious code with static and dynamic (2)/Advanced Malware Analysis and Intelligence - Thukaram, Mahadev;T, Dharmendra;.epub",
+        "pathtoebook": "/home/zile/Project/Books/LIB/Thukaram, Mahadev;T, Dharmendra;/Advanced Malware Analysis and Intelligence_ Investigating malicious code with static and dynamic (2)/Advanced Malware Analysis and Intelligence - Thukaram, Mahadev;T, Dharmendra;.epub",
+        "timestamp": "2025-11-06T07:58:15.721Z",
+        "title": "Advanced Malware Analysis and Intelligence: Investigating malicious code with static and dynamic analysis and threat intelligence"
+      },
+      {
+        "authors": [
+          "Qian Han",
+          "Salvador Mandujano",
+          "Sebastian Porst",
+          "V.S. Subrahmanian",
+          "Sai Deep Tetali",
+          "Yanhai Xiong"
+        ],
+        "key": "/home/zile/Project/Books/LIB/Qian Han/The Android Malware Handbook (6)/The Android Malware Handbook - Qian Han.pdf",
+        "pathtoebook": "/home/zile/Project/Books/LIB/Qian Han/The Android Malware Handbook (6)/The Android Malware Handbook - Qian Han.pdf",
+        "timestamp": "2025-11-05T11:00:09.539Z",
+        "title": "The Android Malware Handbook"
+      },
+      {
+        "authors": [
+          "Poston, Howard E.;Poston, Howard E., III;"
+        ],
+        "key": "/home/zile/Project/Books/LIB/Poston, Howard E.;Poston, Howard E., III;/Blockchain Security from the Bottom Up (3)/Blockchain Security from the Bottom Up - Poston, Howard E.;Poston, Howard E., III;.pdf",
+        "pathtoebook": "/home/zile/Project/Books/LIB/Poston, Howard E.;Poston, Howard E., III;/Blockchain Security from the Bottom Up (3)/Blockchain Security from the Bottom Up - Poston, Howard E.;Poston, Howard E., III;.pdf",
+        "timestamp": "2025-11-05T10:46:19.051Z",
+        "title": "Blockchain Security from the Bottom Up"
+      }
+    ]
+  }
+}

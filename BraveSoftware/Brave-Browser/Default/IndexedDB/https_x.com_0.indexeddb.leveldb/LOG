@@ -1,0 +1,15 @@
+2025/07/04-08:00:51.512 53b Reusing MANIFEST /home/zile/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_x.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/07/04-08:00:51.516 53b Recovering log #7
+2025/07/04-08:00:51.522 53b Reusing old log /home/zile/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_x.com_0.indexeddb.leveldb/000007.log 
+2025/07/04-08:01:05.227 53c Level-0 table #12: started
+2025/07/04-08:01:05.250 53c Level-0 table #12: 225918 bytes OK
+2025/07/04-08:01:05.261 53c Delete type=0 #7
+2025/07/04-08:01:05.262 53c Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2025/07/04-08:01:05.265 53c Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x03\x01\x03\x01\x0d\x001\x007\x005\x000\x009\x001\x004\x008\x007\x003\x005\x002\x005' @ 2743 : 1
+2025/07/04-08:01:05.266 53c Compacting 1@1 + 1@2 files
+2025/07/04-08:01:05.273 53c Generated table #13@1: 66 keys, 55310 bytes
+2025/07/04-08:01:05.273 53c Compacted 1@1 + 1@2 files => 55310 bytes
+2025/07/04-08:01:05.277 53c compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/07/04-08:01:05.278 53c Delete type=2 #12
+2025/07/04-08:01:05.279 53c Delete type=2 #9
+2025/07/04-08:01:05.279 53c Manual compaction at level-1 from '\x00\x03\x01\x03\x01\x0d\x001\x007\x005\x000\x009\x001\x004\x008\x007\x003\x005\x002\x005' @ 2743 : 1 .. (end); will stop at (end)

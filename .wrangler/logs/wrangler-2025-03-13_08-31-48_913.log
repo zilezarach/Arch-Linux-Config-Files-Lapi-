@@ -1,0 +1,48 @@
+
+--- 2025-03-13T08:31:49.086Z debug
+🪵  Writing logs to "/home/zile/.config/.wrangler/logs/wrangler-2025-03-13_08-31-48_913.log"
+---
+
+--- 2025-03-13T08:31:49.086Z debug
+Metrics dispatcher: Posting data {"deviceId":"ae97a76a-05d6-45e8-87a2-0207b9dec700","event":"wrangler command started","timestamp":1741854709086,"properties":{"amplitude_session_id":1741854709083,"amplitude_event_id":0,"wranglerVersion":"3.114.1","osPlatform":"Linux","osVersion":"#1 SMP PREEMPT_DYNAMIC Tue, 22 Oct 2024 18:31:38 +0000","nodeVersion":20,"isFirstUsage":false,"configFileType":"none","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":true,"hasAssets":false,"argsUsed":[],"argsCombination":"","command":"wrangler publish","args":{"xJsonConfig":true,"j":true,"noBundle":false,"latest":false,"keepVars":false,"xAutoCreate":true}}}
+---
+
+--- 2025-03-13T08:31:49.188Z log
+
+ ⛅️ wrangler 3.114.1
+[38;2;255;136;0m--------------------[39m
+
+---
+
+--- 2025-03-13T08:31:49.256Z warn
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1m`wrangler publish` is deprecated and will be removed in the next major version.[0m
+
+  Please use `wrangler deploy` instead, which accepts
+  exactly the same arguments.
+
+
+---
+
+--- 2025-03-13T08:31:49.273Z log
+
+---
+
+--- 2025-03-13T08:31:49.275Z error
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mMissing entry-point: The entry-point should be specified via the command line (e.g. `wrangler deploy path/to/script`) or the `main` config field.[0m
+
+
+---
+
+--- 2025-03-13T08:31:49.275Z debug
+Error: Missing entry-point: The entry-point should be specified via the command line (e.g. `wrangler deploy path/to/script`) or the `main` config field.
+    at getEntry (/home/zile/.nvm/versions/node/v20.18.0/lib/node_modules/wrangler/wrangler-dist/cli.js:120037:11)
+    at Object.handler (/home/zile/.nvm/versions/node/v20.18.0/lib/node_modules/wrangler/wrangler-dist/cli.js:120492:25)
+    at /home/zile/.nvm/versions/node/v20.18.0/lib/node_modules/wrangler/wrangler-dist/cli.js:114808:19
+    at AsyncLocalStorage.run (node:async_hooks:346:14)
+    at run (/home/zile/.nvm/versions/node/v20.18.0/lib/node_modules/wrangler/wrangler-dist/cli.js:84255:61)
+    at Object.handler (/home/zile/.nvm/versions/node/v20.18.0/lib/node_modules/wrangler/wrangler-dist/cli.js:114806:13)
+---
+
+--- 2025-03-13T08:31:49.276Z debug
+Metrics dispatcher: Posting data {"deviceId":"ae97a76a-05d6-45e8-87a2-0207b9dec700","event":"wrangler command errored","timestamp":1741854709276,"properties":{"amplitude_session_id":1741854709083,"amplitude_event_id":1,"wranglerVersion":"3.114.1","osPlatform":"Linux","osVersion":"#1 SMP PREEMPT_DYNAMIC Tue, 22 Oct 2024 18:31:38 +0000","nodeVersion":20,"isFirstUsage":false,"configFileType":"none","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":true,"hasAssets":false,"argsUsed":[],"argsCombination":"","command":"wrangler publish","args":{"xJsonConfig":true,"j":true,"noBundle":false,"latest":false,"keepVars":false,"xAutoCreate":true},"durationMs":227,"durationSeconds":0.227,"durationMinutes":0.0037833333333333334,"errorType":"UserError"}}
+---

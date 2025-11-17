@@ -1,0 +1,75 @@
+13:15:36 [vokoscreenNG] Desktop session is a Wayland session
+13:15:36 [vokoscreenNG] Version: 4.2.0
+13:15:36 [vokoscreenNG] Locale: en_US
+13:15:36 [vokoscreenNG] Log from: 2025-01-13 13:15:36
+13:15:36 [vokoscreenNG] Country: United States
+13:15:36 [vokoscreenNG] Qt: 6.8.0
+13:15:36 [vokoscreenNG] GStreamer 1.24.8
+13:15:36 [vokoscreenNG] Operating system: Arch Linux
+13:15:36 [vokoscreenNG] CPU Architecture: x86_64
+13:15:36 [vokoscreenNG] Count CPU: 4
+13:15:36 [vokoscreenNG] vokoscreenNG running as: wayland client
+13:15:36 [vokoscreenNG] vokoscreenNG running on: wayland
+13:15:36 [vokoscreenNG] Desktop: Hyprland
+13:15:36 [vokoscreenNG] Icon-Theme: hicolor
+13:15:36 [vokoscreenNG] Styles: QList(qt5ct-style, qt6ct-style, Windows, Fusion)
+13:15:36 [vokoscreenNG] Qt-PluginsPath:      /usr/lib/qt6/plugins
+13:15:36 [vokoscreenNG] Qt-TranslationsPath: /usr/share/qt6/translations
+13:15:36 [vokoscreenNG] Qt-LibraryPath:      /usr/lib
+13:15:36 [vokoscreenNG] Log: /home/zile/.config/vokoscreenNG/log/2025-01-13_13-15-36.log
+13:15:36 [vokoscreenNG] Default Videopath: /home/zile/Videos
+
+13:15:36 [vokoscreenNG] --- GStreamer elements ---
+13:15:36 [vokoscreenNG] + pipewiresrc
+13:15:36 [vokoscreenNG] + pulsesrc
+13:15:36 [vokoscreenNG] + queue
+13:15:36 [vokoscreenNG] + capsfilter
+13:15:36 [vokoscreenNG] + videoconvert
+13:15:36 [vokoscreenNG] + videorate
+13:15:36 [vokoscreenNG] + audioconvert
+13:15:36 [vokoscreenNG] + audiorate
+13:15:36 [vokoscreenNG] + filesink
+13:15:36 [vokoscreenNG] + videoscale
+13:15:36 [vokoscreenNG] + h264parse
+13:15:36 [vokoscreenNG] + audiomixer
+13:15:36 [vokoscreenNG] + videocrop
+
+13:15:36 [vokoscreenNG] Formats, video- and audio codec are only for record, not for the player
+13:15:36 [vokoscreenNG] Video formats:
+13:15:36 [vokoscreenNG] + matroskamux (mkv)
+13:15:36 [vokoscreenNG] + webmmux (webm)
+13:15:36 [vokoscreenNG] + avimux (avi)
+13:15:36 [vokoscreenNG] + mp4mux (mp4)
+13:15:36 [vokoscreenNG] + qtmux (mov)
+
+13:15:36 [vokoscreenNG] Format was changed, codecs are inserted:
+13:15:36 [vokoscreenNG] + vp8enc
+13:15:36 [vokoscreenNG] + x264enc
+
+13:15:36 [vokoscreenNG] Video encoder:
+13:15:36 [vokoscreenNG] - openh264enc
+13:15:36 [vokoscreenNG] + vp8enc
+13:15:36 [vokoscreenNG] + x264enc
+
+13:15:36 [vokoscreenNG] Audio encoder:
+13:15:36 [vokoscreenNG] + vorbisenc
+13:15:36 [vokoscreenNG] + flacenc
+13:15:36 [vokoscreenNG] + opusenc
+13:15:36 [vokoscreenNG] + lamemp3enc
+
+13:15:36 [vokoscreenNG] This screen is the primary screen:  eDP-1
+13:15:36 [vokoscreenNG] DevicePixelRatio: 2  (Normal displays is 1, Retina display is 2)
+13:15:36 [vokoscreenNG] myDevicePixelRatio: 2
+13:15:36 [vokoscreenNG] Screen Resolution width : 1280
+13:15:36 [vokoscreenNG] Screen Resolution height : 720
+13:15:36 [vokoscreenNG] Vertical refresh rate of the screen in Hz: 60.02
+13:15:36 [vokoscreenNG] Screen orientation Qt::LandscapeOrientation
+13:15:36 [vokoscreenNG] Color depth of the screen:  32
+13:15:36 [vokoscreenNG] Model from screen:  0x04A1
+13:15:36 [vokoscreenNG] Manufactur from screen:  LG Display
+13:15:36 [vokoscreenNG] SerialNumber from screen:  
+
+13:15:36 [vokoscreenNG] Format was changed, codecs are inserted:
+13:15:36 [vokoscreenNG] + x264enc
+13:15:36 [vokoscreenNG] [Camera added:] 64 Integrated_Webcam_HD: Integrate
+13:15:36 The cached device pixel ratio value was stale on window update.  Please file a QTBUG which explains how to reproduce.
